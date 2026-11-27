@@ -11,3 +11,9 @@ ilovesign --help
 
 ## License
 GPL-3.0-or-later
+
+## See Also
+
+Related SigmaOS **pdf-tools** repositories:
+
+- [SigmaOS-ilovepdf](../SigmaOS-ilovepdf/README.md) — SigmaOS iLovePDF — PDF manipulation component
