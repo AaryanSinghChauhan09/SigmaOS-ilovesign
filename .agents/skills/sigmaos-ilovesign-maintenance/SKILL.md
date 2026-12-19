@@ -1,6 +1,6 @@
 ---
 name: sigmaos-ilovesign-maintenance
-description: Maintain SigmaOS-ilovesign (system): SigmaOS iLoveSign — Digital signature component
+description: "Maintain SigmaOS-ilovesign (system): SigmaOS iLoveSign — Digital signature component"
 ---
 
 # SigmaOS-ilovesign Maintenance & Parity Skill
