@@ -16,4 +16,4 @@ GPL-3.0-or-later
 
 Related SigmaOS **pdf-tools** repositories:
 
-- [SigmaOS-ilovepdf](../SigmaOS-ilovepdf/README.md) — SigmaOS iLovePDF — PDF manipulation component
+- [SigmaOS-ilovepdf](https://github.com/AaryanSinghChauhan09/SigmaOS-ilovepdf) — SigmaOS iLovePDF — PDF manipulation component
