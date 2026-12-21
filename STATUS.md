@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS iLoveSign — Digital signature component
+- **Description:** iLoveSign digital signature library
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-ilovesign` · Version `0.1.0` · Kind `-ilovesign` · Category `pdf-tools`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
