@@ -1,6 +1,6 @@
 # SigmaOS-ilovesign
 
-- **Description:** SigmaOS iLoveSign — Digital signature component
+- **Description:** iLoveSign digital signature library
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 2 source file(s), ~384 non-empty LOC
 - **Tests:** none detected
