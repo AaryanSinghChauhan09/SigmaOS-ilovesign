@@ -3,6 +3,7 @@ name = "SigmaOS-ilovesign"
 version = "0.1.0"
 category = "pdf-tools"
 description = "iLoveSign digital signature library"
+language = "rust"
 license = "GPL-3.0-or-later"
 
 [consolidation]
