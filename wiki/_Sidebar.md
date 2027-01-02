@@ -1,6 +1,7 @@
 ## SigmaOS-ilovesign
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-ilovesign — Development Plan
 - [ilovesign_Wiki](ilovesign_Wiki.md) — SigmaOS-ilovesign Component Wiki
 
 ## Fleet
